@@ -122,3 +122,11 @@ main{gap:20px}
 h3{font-size:22px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:680px){
+ .pv-controls .pv-secondary-tabs{flex-basis:100%}
+ .pf-type-btn{flex:1 0 auto;padding-inline:9px}
+ .pv-mode{padding:5px 12px;font-size:12px}
+ .topnav div{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+ .topnav a{padding:3px;font-size:13px}
+ .topnav{border-radius:20px}
+}
