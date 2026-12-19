@@ -25,27 +25,52 @@ const mainPageConfig = {name:'코사',artmugUrl:''};
 <link rel="icon" href="profile.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="./portfolio-view.css">
-<link rel="stylesheet" href="./design.css?v=5">
+<link rel="stylesheet" href="./design.css?v=6">
 </head>
 <body>
-<header id="hero"><div id="section-about">
+<header id="hero"><div class="hero-art">
   <div class="band"></div>
   <div class="medal"><img src="profile.png" alt="새싹을 단 코사 캐릭터">
   <h1><svg viewBox="0 0 260 108" aria-label="아트머그 코사" role="img"><defs><path id="curve" d="M17 15 Q130 151 243 15"/></defs><text><textPath href="#curve" startOffset="50%" text-anchor="middle">아트머그 코사</textPath></text></svg></h1></div>
 </div></header>
-<nav class="topnav" id="topnav"><div><a href="#section-portfolio">포트폴리오</a><a href="#section-process">진행 과정</a><a href="#section-price">견적 계산기</a><a href="#section-request">신청 양식</a><a href="#section-calendar">예약 슬롯</a><a href="#section-notice">협업 작가</a></div></nav>
-<main><section class="main-acc-item" id="section-portfolio">
-<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-portfolio"><span class="num">01</span>포트폴리오<small>WORKS</small><span class="sign"></span></button></h2>
+<nav class="topnav" id="topnav"><div><a href="#section-about">작가소개</a><a href="#section-notice">안내사항</a><a href="#section-portfolio">포트폴리오</a><a href="#section-process">진행 과정</a><a href="#section-price">견적 계산기</a><a href="#section-request">신청 양식</a><a href="#section-calendar">예약 슬롯</a><a href="#section-partners">협업 작가</a></div></nav>
+<main>
+<section class="main-acc-item" id="section-about">
+<h2><button class="main-acc-header" aria-expanded="false" aria-controls="acc-body-about"><span class="num">01</span>작가소개<small>ABOUT</small><span class="sign"></span></button></h2>
+<div class="main-acc-body" id="acc-body-about">
+<h3>안녕하세요! 리거 코사입니다. :)</h3>
+<p>언제나 <strong>만족스러운 결과물</strong>을 제작하기 위해 꼼꼼하고 책임감 있게 작업하고 있습니다.<br>한 번 맡겨 주신 분들이 다시 찾아와 주실 수 있도록 모든 작업에 최선을 다하겠습니다.</p>
+<p>버츄얼이 처음이신 분들도 어렵지 않게 진행하실 수 있도록<br>처음부터 끝까지 <strong>친절하게 안내</strong>해 드립니다.</p>
+<p>궁금한 점이 있으시다면 <strong>언제든 편하게 문의해 주세요!</strong></p></div></section>
+<section class="main-acc-item" id="section-notice">
+<h2><button class="main-acc-header" aria-expanded="false" aria-controls="acc-body-notice"><span class="num">02</span>안내사항<small>GUIDE</small><span class="sign"></span></button></h2>
+<div class="main-acc-body" id="acc-body-notice">
+<article><h3>저작권 및 이용 범위</h3>
+<p>모든 작업물의 저작권은 코사에게 있습니다.</p>
+<p><strong>비상업용 모델</strong>은 개인 소장 및 개인적인 용도로만 이용할 수 있으며, 방송 및 상업적 이용은 불가능합니다.</p>
+<p><strong>방송용 모델</strong>은 개인 이용, 방송 활동, 수익 창출 등 상업적 이용이 모두 가능합니다.</p></article>
+<article><h3>2차 가공 및 파일 이용</h3>
+<p>별도로 구매하지 않은 경우 2차 가공, 파일 판매, 양도 및 재배포는 <strong>금지됩니다.</strong></p>
+<p>수정 가능한 원본 작업 파일은 <strong>추가 옵션으로만</strong> 구매하실 수 있습니다.</p></article>
+<article><h3>포트폴리오</h3>
+<p>제작된 작업물은 포트폴리오 및 홍보 목적으로 사용될 수 있습니다.</p>
+<p>비공개를 원하시면 <strong>작업 전에</strong> 말씀해 주세요. 별도의 추가 비용이 발생합니다.</p></article>
+<article><h3>A/S 및 추가 작업</h3>
+<p>완성 후에도 원본 파일은 기본적으로 제가 보관합니다.</p>
+<p>일러스트가 준비되어 있다면 기존 모델의 파츠 및 기능 추가 작업도 가능합니다.</p>
+<p>리깅 과정에서 발생한 오류는 <strong>기간 제한 없이 무상으로</strong> 수정해 드립니다.</p></article></div></section>
+<section class="main-acc-item" id="section-portfolio">
+<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-portfolio"><span class="num">03</span>포트폴리오<small>WORKS</small><span class="sign"></span></button></h2>
 <div class="main-acc-body open" id="acc-body-portfolio"><p role="status">작업 예시를 불러오는 중입니다.</p></div></section>
 <section class="main-acc-item" id="section-process">
-<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-process"><span class="num">02</span>진행 과정<small>PROCESS</small><span class="sign"></span></button></h2>
+<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-process"><span class="num">04</span>진행 과정<small>PROCESS</small><span class="sign"></span></button></h2>
 <div class="main-acc-body open" id="acc-body-process"><h3>리깅 컨펌 안내</h3><p>기본 리깅은 총 세 번에 걸쳐 확인합니다. 추가 옵션은 기능과 작업 상황에 맞춰 각 단계에서 진행합니다.</p>
 <ol class="steps"><li><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M3 16Q24 -4 45 16Q24 36 3 16Z"/><circle cx="24" cy="16" r="7"/></svg><small>1차 컨펌</small><h4>안면 리깅 완료 후</h4><p>눈 깜빡임, 놀람, 웃음, 눈 물리와 XY 움직임, 눈썹과 입의 표정을 확인합니다.</p></li><li><svg viewBox="0 0 48 32" aria-hidden="true"><circle cx="24" cy="16" r="13"/><path d="M20 3q12 13 0 26M4 14q19 12 40 0m-5-1 5 1-2 5"/></svg><small>2차 컨펌</small><h4>두상 리깅 완료 후</h4><p>두상 XY 움직임과 Z축 기울기, 헤어 XYZ 물리와 Z축 기울기를 확인합니다.</p></li><li><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M24 1Q24 16 39 16Q24 16 24 31Q24 16 9 16Q24 16 24 1ZM39 1v8m-4-4h8M7 23v6m-3-3h6"/></svg><small>3차 컨펌</small><h4>전체 리깅 완료 후</h4><p>몸의 XYZ 움직임과 바디 포지션 X, 의상 XYZ 물리와 바디 포지션 X 물리를 확인합니다.</p></li></ol></div></section>
 <section class="main-acc-item" id="section-price">
-<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-price"><span class="num">03</span>견적 계산기<small>ESTIMATE</small><span class="sign"></span></button></h2>
+<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-price"><span class="num">05</span>견적 계산기<small>ESTIMATE</small><span class="sign"></span></button></h2>
 <div class="main-acc-body open" id="acc-body-price"><div class="estimate"><div id="estCatList"></div><aside><h3>예상 견적</h3><div id="receiptBox"></div></aside></div></div></section>
 <section class="main-acc-item" id="section-request">
-<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-request"><span class="num">04</span>신청 양식<small>REQUEST</small><span class="sign"></span></button></h2>
+<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-request"><span class="num">06</span>신청 양식<small>REQUEST</small><span class="sign"></span></button></h2>
 <div class="main-acc-body open" id="acc-body-request"><h3>버츄얼 모델 리깅 외주 신청서</h3><p>원활한 진행과 정확한 견적 안내를 위해 작성해 주세요. 아직 정해지지 않았거나 작성하기 어려운 항목은 비워 두셔도 괜찮습니다.</p>
 <div id="application"><label><span>활동명</span><input type="text"></label>
 <label><span>활동 플랫폼</span><input type="text"></label>
@@ -66,11 +91,11 @@ const mainPageConfig = {name:'코사',artmugUrl:''};
 <label><span>기타 문의 사항</span><textarea rows="3"></textarea></label></div>
 <button class="form-copy-btn" id="formCopyBtn">양식 + 견적 복사하기</button><textarea id="manualCopy" aria-label="직접 복사할 신청서" rows="8" readonly hidden></textarea><div id="copyToast" role="status"></div></div></section>
 <section class="main-acc-item" id="section-calendar">
-<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-calendar"><span class="num">05</span>예약 슬롯<small>SCHEDULE</small><span class="sign"></span></button></h2>
+<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-calendar"><span class="num">07</span>예약 슬롯<small>SCHEDULE</small><span class="sign"></span></button></h2>
 <div class="main-acc-body open" id="acc-body-calendar"><div id="sayuSlots"></div><p class="legend">○ 예약 가능　 ● 예약 완료</p><details class="sayu-calendar-detail"><summary>날짜별 작업 일정 보기</summary><div class="calendar-top"><div class="calendar-nav"><button id="calPrev" aria-label="이전 달">❮</button><div class="calendar-month" id="calMonthLabel"></div><button id="calNext" aria-label="다음 달">❯</button></div></div><div class="calendar-grid"><div class="calendar-weekdays"><div>일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div>토</div></div><div class="calendar-days" id="calDays"></div></div></details></div></section>
-<section class="main-acc-item" id="section-notice">
-<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-notice"><span class="num">06</span>협업 작가<small>PARTNERS</small><span class="sign"></span></button></h2>
-<div class="main-acc-body open" id="acc-body-notice"><h3>협업 할인 혜택</h3><p>아래 작가님과 코사에게 함께 의뢰하시면 할인과 추가 혜택을 받으실 수 있어요.</p>
+<section class="main-acc-item" id="section-partners">
+<h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-partners"><span class="num">08</span>협업 작가<small>PARTNERS</small><span class="sign"></span></button></h2>
+<div class="main-acc-body open" id="acc-body-partners"><h3>협업 할인 혜택</h3><p>아래 작가님과 코사에게 함께 의뢰하시면 할인과 추가 혜택을 받으실 수 있어요.</p>
 <div class="partners"><a target="_blank" rel="noopener noreferrer" href="https://artmug.kr/index.php?channel=view&amp;uid=53280"><div><img src="./53280-1.jpg" alt="토시 작업 예시 1" loading="lazy"><img src="./53280-2.jpg" alt="토시 작업 예시 2" loading="lazy"><img src="./53280-3.jpg" alt="토시 작업 예시 3" loading="lazy"></div><h4>토시 작가님 <span>↗</span></h4><p>5만 원 할인 + 볼빵빵 기능 + 입 X 기능</p></a>
 <a target="_blank" rel="noopener noreferrer" href="https://artmug.kr/index.php?channel=view&amp;uid=58932"><div><img src="./58932-1.jpg" alt="교백 작업 예시 1" loading="lazy"><img src="./58932-2.jpg" alt="교백 작업 예시 2" loading="lazy"><img src="./58932-3.jpg" alt="교백 작업 예시 3" loading="lazy"></div><h4>교백 작가님 <span>↗</span></h4><p>5만 원 할인 + 표정 3개 추가</p></a>
 <a target="_blank" rel="noopener noreferrer" href="https://artmug.kr/index.php?channel=view&amp;uid=59174"><div><img src="./59174-1.jpg" alt="TTingdong 작업 예시 1" loading="lazy"><img src="./59174-2.jpg" alt="TTingdong 작업 예시 2" loading="lazy"><img src="./59174-3.jpg" alt="TTingdong 작업 예시 3" loading="lazy"></div><h4>TTingdong 작가님 <span>↗</span></h4><p>5만 원 할인 + 볼빵빵 기능 + 표정 1개 추가</p></a>
