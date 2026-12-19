@@ -1,0 +1,16 @@
+{
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "auth": {
+    "authorizedDomains": [
+      "kosa09.github.io",
+      "hanxin123123.github.io",
+      "arthtmlpage-main-kosa.firebaseapp.com",
+      "arthtmlpage-main-kosa.web.app"
+    ],
+    "providers": {
+      "anonymous": true
+    }
+  }
+}
