@@ -9,13 +9,13 @@ h1,h2,h3,h4,p,ol{margin:0;padding:0}
 h1,h2,h3,h4,footer{font:400 25px/1.3 Jua,sans-serif}
 p{margin-top:8px}
 [hidden]{display:none!important}
-#hero{position:relative;margin:0 auto;width:min(97%,1180px);height:clamp(238px,35vw,408px);padding-top:4%}
+#hero{position:relative;margin:0 auto;width:100%;height:clamp(220px,31vw,360px)}
 #section-about{position:absolute;inset:0;container-type:inline-size}
-.band{position:absolute;inset:16% 0 22%;background:linear-gradient(112deg,#79685e,#675951 55%,#756155);box-shadow:0 9px #d8c6b9;overflow:hidden}
+.band{position:absolute;inset:0 0 22%;background:linear-gradient(112deg,#79685e,#675951 55%,#756155);box-shadow:0 9px #d8c6b9;overflow:hidden}
 .band:before,.band:after{content:"";position:absolute;inset:0}
 .band:before{background:radial-gradient(circle,#ffe9d744 22%,transparent 25%) 0 0/1.9cqw 1.9cqw;mask-image:linear-gradient(172deg,#000 8%,transparent 72%)}
-.band:after{background:radial-gradient(ellipse at 50% 0,white 68%,#eadfd7 69% 78%,transparent 79%) 0 0/8.33333% 100% repeat-x;height:clamp(27px,5cqw,61px)}
-.medal{position:absolute;top:56%;left:50%;width:clamp(106px,16cqw,180px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:white;box-shadow:0 0 0 5px #fff4,0 8px 15px #30201619}
+.band:after{height:calc(4.166667cqw + 8px);background:radial-gradient(ellipse 50% 100% at 50% 0,#fff 98%,transparent 100%) 0 0/8.333333% 4.166667cqw repeat-x,radial-gradient(ellipse 50% 100% at 50% 0,#eadfd7 98%,transparent 100%) 0 0/8.333333% 100% repeat-x}
+.medal{position:absolute;top:52%;left:50%;width:clamp(106px,16cqw,180px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:white;box-shadow:0 0 0 5px #fff4,0 8px 15px #30201619}
 .medal img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;transition:transform .4s}
 .medal:hover img{transform:translateY(-4px) rotate(4deg)}
 .medal:before,.medal:after{content:"✦";position:absolute;top:31%;left:-38%;color:#fff2d8;font-size:clamp(19px,3cqw,34px);animation:twinkle 3s ease-in-out infinite}
@@ -24,7 +24,7 @@ p{margin-top:8px}
 h1{position:absolute;width:173%;top:70%;left:-36.5%;pointer-events:none}
 h1 svg{display:block;width:100%;overflow:visible}
 h1 text{font:44px Jua,sans-serif;fill:var(--main);paint-order:stroke;stroke:white;stroke-width:7;stroke-linejoin:round;filter:drop-shadow(0 3px #d6bbaa)}
-.topnav{position:sticky;top:0;z-index:12;width:min(96%,984px);margin:0 auto 28px;padding:6px;background:#fffdfbee;backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:40px;box-shadow:0 3px 12px #67595112;transform:translateY(var(--embed-nav-offset,0))}
+.topnav{position:sticky;top:0;z-index:12;width:min(96%,984px);margin:0 auto 28px;padding:6px;background:#fffdfbee;backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:40px;box-shadow:0 3px 12px #67595112;top:var(--embed-nav-offset,0px);transition:none}
 .topnav div,.pv-secondary-tabs{display:flex;overflow-x:auto;scrollbar-width:none;gap:4px}
 .topnav a{flex:1 0 auto;white-space:nowrap;padding:8px 16px;text-align:center;border-radius:32px;font-weight:750}
 .topnav a:hover,.topnav a:focus-visible,.pf-type-btn:hover{background:var(--main-pale2)}
@@ -130,3 +130,16 @@ h3{font-size:22px}
  .topnav a{padding:3px;font-size:13px}
  .topnav{border-radius:20px}
 }
+
+.sayu-calendar-detail{border-top:1px dashed var(--border);margin-top:20px;padding-top:16px}
+.sayu-calendar-detail summary{cursor:pointer;font-weight:750;text-align:center;padding:12px;border-radius:12px;background:var(--main-pale2)}
+.calendar-nav button{width:40px;height:36px;border-radius:12px;background:var(--main-pale)}
+.calendar-month{font-weight:800}
+.calendar-weekdays{padding:12px 0;font-weight:700}
+.calendar-days{gap:clamp(2px,.6vw,8px)}
+.cal-day{background:var(--main-pale);padding:10px 0;border-radius:10px}
+.cal-day.today{box-shadow:inset 0 0 0 2px var(--accent)}
+.cal-badge{font-size:clamp(9px,1.9vw,13px);letter-spacing:-.06em;color:#437053}
+.cal-badge.deadline,.sunday .day-num{color:#b54428}
+.cal-badge.closed,.cal-badge.holiday{color:#665e5b;opacity:1}
+.other-month{background:transparent}

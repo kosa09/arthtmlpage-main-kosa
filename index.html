@@ -25,7 +25,7 @@ const mainPageConfig = {name:'코사',artmugUrl:''};
 <link rel="icon" href="profile.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="./portfolio-view.css">
-<link rel="stylesheet" href="./design.css?v=2">
+<link rel="stylesheet" href="./design.css?v=5">
 </head>
 <body>
 <header id="hero"><div id="section-about">
@@ -67,7 +67,7 @@ const mainPageConfig = {name:'코사',artmugUrl:''};
 <button class="form-copy-btn" id="formCopyBtn">양식 + 견적 복사하기</button><textarea id="manualCopy" aria-label="직접 복사할 신청서" rows="8" readonly hidden></textarea><div id="copyToast" role="status"></div></div></section>
 <section class="main-acc-item" id="section-calendar">
 <h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-calendar"><span class="num">05</span>예약 슬롯<small>SCHEDULE</small><span class="sign"></span></button></h2>
-<div class="main-acc-body open" id="acc-body-calendar"><div id="sayuSlots"></div><p class="legend">○ 예약 가능　 ● 예약 완료</p><details hidden class="sayu-calendar-detail"><summary>날짜별 작업 일정 보기</summary><div class="calendar-top"><div class="calendar-nav"><button id="calPrev" aria-label="이전 달">❮</button><div class="calendar-month" id="calMonthLabel"></div><button id="calNext" aria-label="다음 달">❯</button></div></div><div class="calendar-grid"><div class="calendar-weekdays"><div>일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div>토</div></div><div class="calendar-days" id="calDays"></div></div></details></div></section>
+<div class="main-acc-body open" id="acc-body-calendar"><div id="sayuSlots"></div><p class="legend">○ 예약 가능　 ● 예약 완료</p><details class="sayu-calendar-detail"><summary>날짜별 작업 일정 보기</summary><div class="calendar-top"><div class="calendar-nav"><button id="calPrev" aria-label="이전 달">❮</button><div class="calendar-month" id="calMonthLabel"></div><button id="calNext" aria-label="다음 달">❯</button></div></div><div class="calendar-grid"><div class="calendar-weekdays"><div>일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div>토</div></div><div class="calendar-days" id="calDays"></div></div></details></div></section>
 <section class="main-acc-item" id="section-notice">
 <h2><button class="main-acc-header open" aria-expanded="true" aria-controls="acc-body-notice"><span class="num">06</span>협업 작가<small>PARTNERS</small><span class="sign"></span></button></h2>
 <div class="main-acc-body open" id="acc-body-notice"><h3>협업 할인 혜택</h3><p>아래 작가님과 코사에게 함께 의뢰하시면 할인과 추가 혜택을 받으실 수 있어요.</p>
@@ -138,10 +138,10 @@ document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
 window.addEventListener('load',()=>parent.postMessage({type:'sliderHeight',value:document.body.scrollHeight},'*'));
 </script>
 <script src="./video-dialog.js"></script>
-<script src="./embed-client.js"></script>
+<script src="./embed-client.js?v=5"></script>
 
 <script src="./setting.js"></script>
-<script src="./sayu-slots.js"></script>
+<script src="./sayu-slots.js?v=5"></script>
 <script src="./portfolio-model.js?v=0.0.2"></script>
 <script src="./portfolio-view.js?v=0.0.2-sayu-tabs"></script>
 
@@ -150,7 +150,7 @@ window.addEventListener('load',()=>parent.postMessage({type:'sliderHeight',value
 <script src="./analytics-geometry.js"></script>
 <script src="./firebase-analytics.js"></script>
 <script src="./analytics-runtime.js"></script>
-<script type="module" src="./portfolio-sync.js?v=0.0.2"></script>
+<script type="module" src="./portfolio-sync.js?v=5"></script>
 
 </body>
 </html>

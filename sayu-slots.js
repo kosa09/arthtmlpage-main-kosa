@@ -1,5 +1,7 @@
-(() => {
- const root=document.getElementById('sayuSlots'),slots=window.sayuSettings?.slots||{};
+window.renderBookingSlots = function(saved) {
+ const root=document.getElementById('sayuSlots');
+ const slots=saved || window.sayuSettings?.slots || {};
+ root.replaceChildren();
  const now=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit'}).format(new Date());
  const start=/^\d{4}-(0[1-9]|1[0-2])$/.test(slots.startMonth||'')?slots.startMonth:now;
  const [year,month]=start.split('-').map(Number);
@@ -13,4 +15,5 @@
   else circles.textContent=valid?'슬롯 없음':'문의';
   const note=document.createElement('p');note.textContent=!valid?'예약 일정은 문의해 주세요.':row.total===0?'이번 달은 예약을 받지 않습니다.':row.booked===row.total?'예약이 마감되었습니다.':(row.total-row.booked)+'개 슬롯 예약 가능';card.append(circles,note);root.append(card);
  }
-})();
+};
+window.renderBookingSlots();

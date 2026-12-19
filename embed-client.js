@@ -41,7 +41,9 @@
       window.artmugViewport=event.data;
       window.dispatchEvent(new Event('artmug-viewport'));
       bridge = true;
-      navOffset = Math.max(0, Math.min(event.data.top, window.innerHeight - 80));
+      // Sticky positioning accounts for the banner's natural height.
+      const nav = document.getElementById('topnav');
+      navOffset = Math.max(0, Math.min(event.data.top, window.innerHeight - nav.offsetHeight));
       document.documentElement.style.setProperty('--embed-nav-offset',navOffset + 'px');
     }
   });

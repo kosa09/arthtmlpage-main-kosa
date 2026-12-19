@@ -11,7 +11,9 @@ export async function startPortfolioSync() {
     const unsubscribe = [
       onValue(ref(db, 'callendar-setting'), snapshot => {
         const labels = {available: '작업가능', deadline: '마감임박', holiday: '휴일', closed: '마감'};
-        const dates = snapshot.val()?.dates || {};
+        const settings = snapshot.val() || {};
+        window.renderBookingSlots(settings.slots);
+        const dates = settings.dates || {};
         Object.keys(specialDates).forEach(key => delete specialDates[key]);
         for (const [key, type] of Object.entries(dates)) {
           if (typeof type === 'string' && Object.hasOwn(labels, type)) {

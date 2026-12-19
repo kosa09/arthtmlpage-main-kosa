@@ -12,6 +12,15 @@
   const attached = Symbol.for('artmug.embed.bridge');
   if (!frame || frame[attached]) return;
   frame[attached] = true;
+  frame.title = '코사 포트폴리오';
+  frame.style.borderRadius = '0';
+  if (frame.matches('#detailViews > .detailinfo > .showcontent > iframe:first-child')) {
+    for (let node = frame.parentElement; node; node = node.parentElement) {
+      node.style.paddingTop = '0';
+      node.style.paddingInline = '0';
+      if (node.id === 'detailViews') break;
+    }
+  }
   const frameURL = new URL(frame.src);
   const origin = frameURL.origin;
   const fullHeight = frameURL.searchParams.get('embed') === 'full';
