@@ -9,6 +9,7 @@ export async function startPortfolioSync() {
     const db = getDatabase(initializeApp(firebaseConfig));
     // 각각 구독하므로 main-page 쓰기 오류가 포트폴리오 읽기를 막지 않습니다.
     const unsubscribe = [
+      subscribeTheme(db,ref,onValue),
       onValue(ref(db, 'callendar-setting'), snapshot => {
         const labels = {available: '작업가능', deadline: '마감임박', holiday: '휴일', closed: '마감'};
         const settings = snapshot.val() || {};
@@ -49,3 +50,41 @@ export async function startPortfolioSync() {
 }
 
 startPortfolioSync();
+
+function subscribeTheme(db, ref, onValue) {
+  let parentOrigin, route, latest, last, revision=0, stopped=false;
+  try { parentOrigin=new URL(document.referrer).origin; } catch {}
+  const canPost=parent!==window && ['https://artmug.kr','https://www.artmug.kr','https://m.artmug.kr'].includes(parentOrigin);
+  function send(){
+    if(canPost && last!==undefined)parent.postMessage({channel:'artmug-embed-v1',type:'commission-theme',theme:last},parentOrigin);
+  }
+  // The outer script can attach after the first database response.
+  function handshake(event){
+    if(event.source===parent && event.origin===parentOrigin && event.data?.channel==='artmug-embed-v1' && event.data.type==='context'){
+      try{
+        const url=new URL(event.data.url);
+        if(url.origin!==parentOrigin)return;
+        route=url;
+      }catch{return;}
+      window.removeEventListener('message',handshake);
+      if(latest!==undefined)render(latest);
+    }
+  }
+  if(canPost){
+    window.addEventListener('message',handshake);
+    parent.postMessage({channel:'artmug-embed-v1',type:'ready'},parentOrigin);
+  }
+  async function render(value){
+    const turn=++revision;
+    try {
+      latest=value;
+      const {applyTheme,themeForDevice}=await import('./theme-engine.js?v=2');
+      if(stopped || turn!==revision)return;
+      const selected=themeForDevice(value,route);
+      last=applyTheme(selected,'main')?selected:null;
+      send();
+    } catch { console.warn('테마 모듈을 불러오지 못했습니다.'); }
+  }
+  const off=onValue(ref(db,'theme'),snap=>render(snap.val()),()=>render(null));
+  return ()=>{ stopped=true; off(); window.removeEventListener('message',handshake); };
+}
